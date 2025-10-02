@@ -1,0 +1,50 @@
+/* General */
+body { margin: 0; font-family: Arial, sans-serif; scroll-behavior: smooth; }
+h1, h2 { margin: 10px 0; }
+.section { padding: 60px 20px; text-align: center; }
+footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+
+/* Header */
+header {
+  background: #333;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .logo { font-size: 20px; font-weight: bold; }
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 16px;
+}
+header nav a:hover { color: yellowgreen; }
+header nav a.active { color: cyan; }
+
+/* Hero */
+.hero {
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+  color: white;
+  height: 100vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero h1 { font-size: 50px; }
+.hero p { font-size: 20px; }
+
+/* Gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.gallery img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
